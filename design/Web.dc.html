@@ -1,0 +1,154 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<title>Tableau de bord web</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400..800&amp;family=JetBrains+Mono:wght@400;600&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0}
+a{color:#087e8b}a:hover{color:#066570}
+</style>
+</helmet>
+<div style="width: 100%; min-height: 1300px; box-sizing: border-box; background: #f8f7f3; color: #172126; font-family: Inter, -apple-system, sans-serif">
+
+<header style="height: 72px; background: #f8f7f3e6; border-bottom: 1px solid #dce3e3cc; display: flex; align-items: center">
+<div style="width: 100%; max-width: 1200px; margin: 0 auto; padding: 0 32px; box-sizing: border-box; display: flex; align-items: center; justify-content: space-between; gap: 24px; flex-wrap: wrap">
+<div style="display: flex; align-items: center; gap: 12px">
+<div style="width: 36px; height: 36px; border-radius: 8px; background: #087e8b; display: flex; align-items: center; justify-content: center">
+<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#ffffff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6.5 6.5h11M6.5 17.5h11M4 9v6M20 9v6M8 6.5v11M16 6.5v11"></path></svg>
+</div>
+<span style="font-size: 20px; line-height: 25px; font-weight: 700; letter-spacing: -0.5px">Cross-Training Quiz</span>
+</div>
+<nav aria-label="Navigation principale" style="display: flex; gap: 28px; font-size: 16px; font-weight: 500; flex-wrap: wrap">
+<a href="Web.dc.html" aria-current="page" style="color: #087e8b; text-decoration: none; font-weight: 600">Accueil</a>
+<a href="Anatomie.dc.html" style="color: #172126; text-decoration: none">Anatomie</a>
+<a href="Quiz.dc.html" style="color: #172126; text-decoration: none">QCM</a>
+<a href="Flashcards.dc.html" style="color: #172126; text-decoration: none">Flashcards</a>
+<a href="Resultats.dc.html" style="color: #172126; text-decoration: none">Progrès</a>
+</nav>
+<div style="display: flex; align-items: center; gap: 12px">
+<button type="button" aria-label="Changer le thème" style="width: 44px; height: 44px; border-radius: 8px; background: #ffffff; border: 1px solid #dce3e3; display: flex; align-items: center; justify-content: center; cursor: pointer">
+<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#617078" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.79A9 9 0 1 1 11.21 3a7 7 0 0 0 9.79 9.79Z"></path></svg>
+</button>
+</div>
+</div>
+</header>
+
+<main style="max-width: 1200px; margin: 0 auto; padding: 40px 32px 56px; box-sizing: border-box; display: flex; flex-direction: column; gap: 56px">
+
+<div style="display: flex; flex-wrap: wrap; gap: 24px; align-items: stretch">
+<section style="flex: 999 1 560px; min-width: 0; background: #ffffff; border: 1px solid #dce3e3; border-radius: 16px; padding: 40px; box-sizing: border-box; display: flex; flex-direction: column; gap: 16px; box-shadow: 0 1px 2px 0 #0000000d">
+<span style="font-size: 14px; line-height: 20px; font-weight: 700; letter-spacing: 0.7px; text-transform: uppercase; color: #087e8b">Évaluation écrite EPS</span>
+<h1 style="margin: 0; font-size: 48px; line-height: 55px; font-weight: 800; letter-spacing: -1.2px; max-width: 640px">Plus que 5 muscles avant d'être prêt</h1>
+<p style="margin: 0; font-size: 18px; line-height: 30px; max-width: 600px">Tu maîtrises 7 muscles sur 12. Une session ciblée de 10 questions sur tes points faibles prend environ 2 minutes.</p>
+<div style="display: flex; gap: 12px; flex-wrap: wrap; margin-top: 8px">
+<a href="Quiz.dc.html" style="background: #087e8b; color: #ffffff; text-decoration: none; font-size: 14px; line-height: 20px; font-weight: 600; padding: 12px 20px; border-radius: 8px; box-shadow: 0 1px 2px 0 #0000000d">Réviser mes points faibles</a>
+<a href="Quiz.dc.html" style="background: #f8f7f3; color: #172126; border: 1px solid #dce3e3; text-decoration: none; font-size: 14px; line-height: 20px; font-weight: 600; padding: 11px 20px; border-radius: 8px">Lancer le Mode Survie</a>
+</div>
+</section>
+
+<aside aria-label="Records personnels" style="flex: 1 1 300px; min-width: 0; background: #0b2530; color: #ffffff; border-radius: 16px; padding: 32px; box-sizing: border-box; display: flex; flex-direction: column; gap: 20px">
+<span style="font-size: 12px; line-height: 16px; font-weight: 600; letter-spacing: 0.6px; text-transform: uppercase; color: #20b8b0">Tes records</span>
+<div style="display: flex; flex-direction: column; gap: 4px; border-bottom: 1px solid #ffffff24; padding-bottom: 16px">
+<span style="font-size: 14px; color: #ddf4f0">Sprint · 10 questions</span>
+<strong style="font-family: 'JetBrains Mono', monospace; font-size: 28px; line-height: 34px; font-weight: 600">840<span style="font-size: 16px; color: #ddf4f0"> / 1000</span></strong>
+</div>
+<div style="display: flex; flex-direction: column; gap: 4px; border-bottom: 1px solid #ffffff24; padding-bottom: 16px">
+<span style="font-size: 14px; color: #ddf4f0">Complet · 20 questions</span>
+<strong style="font-family: 'JetBrains Mono', monospace; font-size: 28px; line-height: 34px; font-weight: 600">712<span style="font-size: 16px; color: #ddf4f0"> / 1000</span></strong>
+</div>
+<div style="display: flex; flex-direction: column; gap: 4px">
+<span style="font-size: 14px; color: #ddf4f0">Survie</span>
+<strong style="font-family: 'JetBrains Mono', monospace; font-size: 28px; line-height: 34px; font-weight: 600">23<span style="font-size: 16px; color: #ddf4f0"> bonnes réponses</span></strong>
+</div>
+</aside>
+</div>
+
+<section style="display: flex; flex-direction: column; gap: 20px">
+<div style="display: flex; align-items: flex-end; justify-content: space-between; gap: 16px; flex-wrap: wrap">
+<div style="display: flex; flex-direction: column; gap: 6px">
+<span style="font-size: 12px; line-height: 16px; font-weight: 600; letter-spacing: 0.6px; text-transform: uppercase; color: #087e8b">Carte de maîtrise</span>
+<h2 style="margin: 0; font-size: 30px; line-height: 36px; font-weight: 700; letter-spacing: -0.75px">Tes 12 muscles</h2>
+</div>
+<div style="display: flex; gap: 16px; font-size: 13px; font-weight: 500; color: #617078; flex-wrap: wrap">
+<span style="display: flex; align-items: center; gap: 6px"><span style="width: 10px; height: 10px; border-radius: 2px; background: #087e8b"></span>Maîtrisé</span>
+<span style="display: flex; align-items: center; gap: 6px"><span style="width: 10px; height: 10px; border-radius: 2px; background: #0b2530"></span>En cours</span>
+<span style="display: flex; align-items: center; gap: 6px"><span style="width: 10px; height: 10px; border-radius: 2px; background: #f26b5b"></span>À revoir</span>
+</div>
+</div>
+<div style="display: grid; grid-template-columns: repeat(auto-fill, minmax(170px, 1fr)); gap: 12px">
+<sc-for list="{{ muscles }}" as="m" hint-placeholder-count="12">
+<a href="Flashcards.dc.html" style="text-decoration: none; color: #172126; background: #ffffff; border: 1px solid #dce3e3; border-radius: 12px; padding: 16px; display: flex; flex-direction: column; gap: 10px">
+<div style="display: flex; justify-content: space-between; align-items: center; gap: 8px">
+<span style="font-size: 11px; line-height: 15px; font-weight: 600; letter-spacing: 0.3px; text-transform: uppercase; color: #617078">{{ m.view }}</span>
+<span style="font-family: 'JetBrains Mono', monospace; font-size: 12px; font-weight: 600">{{ m.pct }}</span>
+</div>
+<strong style="font-size: 16px; line-height: 21px; font-weight: 700; min-height: 42px">{{ m.name }}</strong>
+<div style="height: 6px; border-radius: 9999px; background: #eef1f0; overflow: hidden"><div style="{{ m.bar }}"></div></div>
+<span style="font-size: 12px; line-height: 16px; font-weight: 600; color: #617078">{{ m.status }}</span>
+</a>
+</sc-for>
+</div>
+</section>
+
+<section style="display: flex; flex-direction: column; gap: 20px">
+<div style="display: flex; flex-direction: column; gap: 6px">
+<span style="font-size: 12px; line-height: 16px; font-weight: 600; letter-spacing: 0.6px; text-transform: uppercase; color: #087e8b">Modes d'entraînement</span>
+<h2 style="margin: 0; font-size: 30px; line-height: 36px; font-weight: 700; letter-spacing: -0.75px">Choisis comment réviser</h2>
+</div>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 16px">
+<a href="Anatomie.dc.html" style="text-decoration: none; color: #172126; background: #ffffff; border: 1px solid #dce3e3; border-radius: 12px; padding: 24px; display: flex; flex-direction: column; gap: 10px">
+<span style="font-family: 'JetBrains Mono', monospace; font-size: 12px; color: #617078">01</span>
+<strong style="font-size: 20px; line-height: 28px; font-weight: 700; letter-spacing: -0.3px">Anatomie</strong>
+<span style="font-size: 14px; line-height: 23px; color: #617078">Clique le bon muscle sur le schéma Face / Dos.</span>
+<span style="font-size: 12px; line-height: 16px; font-weight: 600; letter-spacing: 0.6px; text-transform: uppercase; color: #087e8b; margin-top: 4px">Commencer →</span>
+</a>
+<a href="Quiz.dc.html" style="text-decoration: none; color: #172126; background: #ffffff; border: 1px solid #dce3e3; border-radius: 12px; padding: 24px; display: flex; flex-direction: column; gap: 10px">
+<span style="font-family: 'JetBrains Mono', monospace; font-size: 12px; color: #617078">02</span>
+<strong style="font-size: 20px; line-height: 28px; font-weight: 700; letter-spacing: -0.3px">Exercice → Muscle</strong>
+<span style="font-size: 14px; line-height: 23px; color: #617078">Trouve le muscle principal parmi 4 choix.</span>
+<span style="font-size: 12px; line-height: 16px; font-weight: 600; letter-spacing: 0.6px; text-transform: uppercase; color: #087e8b; margin-top: 4px">Commencer →</span>
+</a>
+<a href="Quiz.dc.html" style="text-decoration: none; color: #172126; background: #ffffff; border: 1px solid #dce3e3; border-radius: 12px; padding: 24px; display: flex; flex-direction: column; gap: 10px">
+<span style="font-family: 'JetBrains Mono', monospace; font-size: 12px; color: #617078">03</span>
+<strong style="font-size: 20px; line-height: 28px; font-weight: 700; letter-spacing: -0.3px">Muscle → Exercice</strong>
+<span style="font-size: 14px; line-height: 23px; color: #617078">Choisis l'exercice qui le travaille le plus.</span>
+<span style="font-size: 12px; line-height: 16px; font-weight: 600; letter-spacing: 0.6px; text-transform: uppercase; color: #087e8b; margin-top: 4px">Commencer →</span>
+</a>
+<a href="Flashcards.dc.html" style="text-decoration: none; color: #172126; background: #ffffff; border: 1px solid #dce3e3; border-radius: 12px; padding: 24px; display: flex; flex-direction: column; gap: 10px">
+<span style="font-family: 'JetBrains Mono', monospace; font-size: 12px; color: #617078">04</span>
+<strong style="font-size: 20px; line-height: 28px; font-weight: 700; letter-spacing: -0.3px">Flashcards</strong>
+<span style="font-size: 14px; line-height: 23px; color: #617078">Révision libre, sans chrono ni score.</span>
+<span style="font-size: 12px; line-height: 16px; font-weight: 600; letter-spacing: 0.6px; text-transform: uppercase; color: #087e8b; margin-top: 4px">Commencer →</span>
+</a>
+</div>
+</section>
+</main>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1440,"height":1300}}'>
+class Component extends DCLogic {
+renderVals() {
+const raw = [
+['Trapèze', 'Dos', 35], ['Deltoïde', 'Face et dos', 90], ['Pectoraux', 'Face', 95],
+['Grand dorsal', 'Dos', 40], ['Biceps', 'Face', 100], ['Triceps', 'Dos', 85],
+['Grand droit de l’abdomen', 'Face', 80], ['Obliques', 'Face', 30], ['Fessiers', 'Dos', 88],
+['Ischio-jambiers', 'Dos', 55], ['Quadriceps', 'Face', 92], ['Gastrocnémien', 'Dos', 62]
+];
+const muscles = raw.map(function (r) {
+const p = r[2];
+const color = p >= 80 ? '#087e8b' : (p >= 50 ? '#0b2530' : '#f26b5b');
+const status = p >= 80 ? 'Maîtrisé' : (p >= 50 ? 'En cours' : 'À revoir');
+return { name: r[0], view: r[1], pct: p + ' %', status: status, bar: 'height: 100%; border-radius: 9999px; width: ' + p + '%; background: ' + color + ';' };
+});
+return { muscles: muscles };
+}
+}
+</script>
+</body>
+</html>
